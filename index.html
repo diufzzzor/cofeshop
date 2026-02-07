@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Ihr Premium Coffee Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+                Café Aroma
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Über uns</a></li>
+                <li><a href="#menu">Menü</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Dark Mode umschalten">
+                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                </li>
+            </ul>
+            <div class="mobile-menu" id="mobileMenu" aria-label="Menü öffnen">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">Seit 2015 in Berlin</span>
+            <h1>Willkommen im<br>Café Aroma</h1>
+            <p>Handwerklich gerösteter Kaffee aus den besten Anbaugebieten der Welt.</p>
+            <a href="#menu" class="cta-button">Unser Menü entdecken</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <img src="images/about.jpg" alt="Café Interior" class="about-image" loading="lazy">
+            <div class="about-content">
+                <span class="section-label">Unsere Geschichte</span>
+                <h2>Über Café Aroma</h2>
+                <p>Seit 2015 servieren wir mit Leidenschaft handwerklich gerösteten Kaffee aus den besten Anbaugebieten der Welt. Unser Café ist ein Ort der Begegnung, wo Tradition auf Innovation trifft.</p>
+                <p>Jede Tasse wird von unseren erfahrenen Baristas mit Sorgfalt zubereitet. Wir legen Wert auf Nachhaltigkeit und arbeiten direkt mit Fair-Trade-Farmen zusammen.</p>
+                <p>Besuchen Sie uns und erleben Sie nicht nur exzellenten Kaffee, sondern auch eine gemütliche Atmosphäre, die zum Verweilen einlädt.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <span class="section-label center">Für jeden Geschmack</span>
+        <h2 class="section-title">Unser Menü</h2>
+        <div class="menu-grid">
+            <div class="menu-card"
+                 data-title="Espresso"
+                 data-img="images/espresso.jpg"
+                 data-price="€2.50"
+                 data-desc="Unser Espresso wird aus handverlesenen Arabica-Bohnen frisch gemahlen und mit einer Temperatur von 93°C durch eine professionelle Siebträgermaschine extrahiert. Das Ergebnis ist ein intensiver, vollmundiger Espresso mit einer haselnussbraunen Crema."
+                 data-origin="Herkunft: Äthiopien &amp; Kolumbien"
+                 data-roast="Röstgrad: Mittel-Dunkel">
+                <img src="images/espresso.jpg" alt="Espresso" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Espresso</h3>
+                    <p>Intensiver, vollmundiger Espresso aus handverlesenen Arabica-Bohnen</p>
+                    <div class="price">€2.50</div>
+                </div>
+            </div>
+            <div class="menu-card"
+                 data-title="Cappuccino"
+                 data-img="images/cappuccino.jpg"
+                 data-price="€3.80"
+                 data-desc="Unser Cappuccino vereint einen kräftigen doppelten Espresso mit cremig aufgeschäumter Milch. Die samtige Milchhaube wird von unseren Baristas kunstvoll als Latte Art gestaltet – jede Tasse ein kleines Kunstwerk."
+                 data-origin="Milch: Regionale Bio-Molkerei"
+                 data-roast="Röstgrad: Mittel">
+                <img src="images/cappuccino.jpg" alt="Cappuccino" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Cappuccino</h3>
+                    <p>Cremiger Cappuccino mit perfekt aufgeschäumter Milch</p>
+                    <div class="price">€3.80</div>
+                </div>
+            </div>
+            <div class="menu-card"
+                 data-title="Latte Macchiato"
+                 data-img="images/latte.jpg"
+                 data-price="€4.20"
+                 data-desc="Drei perfekte Schichten – heiße Milch, kräftiger Espresso und feiner Milchschaum – machen unseren Latte Macchiato zu einem visuellen und geschmacklichen Highlight. Serviert im klassischen hohen Glas."
+                 data-origin="Milch: Regionale Bio-Molkerei"
+                 data-roast="Röstgrad: Mittel">
+                <img src="images/latte.jpg" alt="Latte Macchiato" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Latte Macchiato</h3>
+                    <p>Sanfter Latte mit drei wunderschönen Schichten</p>
+                    <div class="price">€4.20</div>
+                </div>
+            </div>
+            <div class="menu-card"
+                 data-title="Cold Brew"
+                 data-img="images/coldbrew.jpg"
+                 data-price="€4.50"
+                 data-desc="18 Stunden kalt extrahiert für ein besonders mildes, säurearmes Aroma mit natürlicher Süße. Serviert auf Eis – die perfekte Erfrischung an warmen Tagen. Auf Wunsch auch mit Tonic Water oder Hafermilch."
+                 data-origin="Herkunft: Guatemala"
+                 data-roast="Röstgrad: Hell">
+                <img src="images/coldbrew.jpg" alt="Cold Brew" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Cold Brew</h3>
+                    <p>Erfrischender Cold Brew, 18 Stunden kalt extrahiert</p>
+                    <div class="price">€4.50</div>
+                </div>
+            </div>
+            <div class="menu-card"
+                 data-title="Flat White"
+                 data-img="images/flatwhite.jpg"
+                 data-price="€3.90"
+                 data-desc="Die australische Kaffeespezialität mit doppeltem Ristretto und samtig-cremigem Milchschaum. Weniger Milch als ein Latte, dafür intensiverer Kaffeegeschmack mit einer seidigen Textur."
+                 data-origin="Herkunft: Brasilien &amp; Äthiopien"
+                 data-roast="Röstgrad: Mittel-Dunkel">
+                <img src="images/flatwhite.jpg" alt="Flat White" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Flat White</h3>
+                    <p>Australische Spezialität mit samtigem Milchschaum</p>
+                    <div class="price">€3.90</div>
+                </div>
+            </div>
+            <div class="menu-card"
+                 data-title="Croissant"
+                 data-img="images/croissant.jpg"
+                 data-price="€2.80"
+                 data-desc="Jeden Morgen frisch gebacken aus französischer Butter und feinstem Weizenmehl. 72 Stunden Teigruhe sorgen für die perfekte blättrige Textur. Auch erhältlich als Pain au Chocolat oder mit Mandelfüllung."
+                 data-origin="Butter: Französische AOP-Qualität"
+                 data-roast="Backzeit: Frisch am Morgen">
+                <img src="images/croissant.jpg" alt="Croissant" loading="lazy">
+                <div class="menu-card-content">
+                    <h3>Croissant</h3>
+                    <p>Frisch gebackenes, buttriges Croissant aus eigener Herstellung</p>
+                    <div class="price">€2.80</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Schließen">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-image-wrapper">
+                <img class="modal-image" id="modalImage" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-description" id="modalDesc"></p>
+                <div class="modal-details">
+                    <div class="modal-detail-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span id="modalOrigin"></span>
+                    </div>
+                    <div class="modal-detail-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                        <span id="modalRoast"></span>
+                    </div>
+                </div>
+                <div class="modal-price" id="modalPrice"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <span class="section-label center">Wir freuen uns auf Sie</span>
+        <h2 class="section-title">Kontaktieren Sie uns</h2>
+        <div class="contact-form">
+            <div class="success-message" id="successMessage">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet.
+            </div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Ihr vollständiger Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-Mail</label>
+                    <input type="email" id="email" name="email" placeholder="ihre@email.de" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon <span class="optional">(optional)</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="+49 123 456 789">
+                </div>
+                <div class="form-group">
+                    <label for="message">Nachricht</label>
+                    <textarea id="message" name="message" placeholder="Wie können wir Ihnen helfen?" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Nachricht senden</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+                    Café Aroma
+                </a>
+                <p class="footer-tagline">Handwerklich gerösteter Kaffee seit 2015.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Kaffeegasse 12, 10115 Berlin
+                    </li>
+                    <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +49 30 123 456 78
+                    </li>
+                    <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@cafe-aroma.de
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Öffnungszeiten</h4>
+                <ul>
+                    <li>Mo – Fr: 07:00 – 20:00</li>
+                    <li>Sa: 08:00 – 21:00</li>
+                    <li>So: 09:00 – 18:00</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Folgen Sie uns</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="X / Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Café Aroma. Alle Rechte vorbehalten.</p>
+            <div class="footer-legal">
+                <a href="#">Impressum</a>
+                <a href="#">Datenschutz</a>
+                <a href="#">AGB</a>
+                <a href="#">Cookie-Einstellungen</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
